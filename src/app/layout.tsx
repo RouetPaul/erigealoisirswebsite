@@ -38,6 +38,9 @@ export const metadata: Metadata = {
     description: 'Offres multi-activités, chiffres clés, presse.',
     images: ['https://www.erigea-loisirs.example/api/og?title=Erigea%20Loisirs'],
   },
+  verification: {
+    google: 'RFjTY-Tv9mHscZXQPyvX777i5IfGXn0sCVvHKmivHqs',
+  },
 };
 
 export default function RootLayout({
