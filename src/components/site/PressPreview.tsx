@@ -32,7 +32,13 @@ export function PressPreview({ locale }: { locale: string }) {
                   />
                 </div>
                 <h3 className="text-lg font-semibold text-[#60617E]">
-                  <Link href={`/${locale}/press/${p.slug}`}>{p.title}</Link>
+                  {p.externalUrl ? (
+                    <a href={p.externalUrl} target="_blank" rel="noopener noreferrer">
+                      {p.title}
+                    </a>
+                  ) : (
+                    <Link href={`/${locale}/press/${p.slug}`}>{p.title}</Link>
+                  )}
                 </h3>
                 <p className="mt-2 text-sm text-neutral-600">
                   {new Intl.DateTimeFormat(locale, { dateStyle: 'medium' }).format(

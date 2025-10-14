@@ -40,7 +40,13 @@ export default function ClientFilter({
         {filtered.map((p) => (
           <article key={p.slug} className="rounded-xl border border-neutral-200 bg-white p-4">
             <h2 className="text-lg font-semibold">
-              <Link href={`/${locale}/press/${p.slug}`}>{p.title}</Link>
+              {p.externalUrl ? (
+                <a href={p.externalUrl} target="_blank" rel="noopener noreferrer">
+                  {p.title}
+                </a>
+              ) : (
+                <Link href={`/${locale}/press/${p.slug}`}>{p.title}</Link>
+              )}
             </h2>
             <p className="mt-2 text-sm text-neutral-600">
               {new Intl.DateTimeFormat(locale, { dateStyle: 'medium' }).format(

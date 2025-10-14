@@ -7,7 +7,8 @@ import Image from 'next/image';
 
 export async function generateStaticParams() {
   const items = listPress();
-  return items.map((p) => ({ slug: p.slug, locale: p.lang ?? 'fr' }));
+  // Ne pas générer de pages pour les communiqués externes
+  return items.filter((p) => !p.externalUrl).map((p) => ({ slug: p.slug, locale: p.lang ?? 'fr' }));
 }
 
 export async function generateMetadata({
@@ -53,6 +54,8 @@ export default async function PressDetail({
   const { slug, locale } = await params;
   const doc = getPressBySlug(slug);
   if (!doc) return notFound();
+  // Si communiqué externe, ne pas afficher de page détail
+  if (doc.frontmatter.externalUrl) return notFound();
   const processed = await remark().use(html).process(doc.content);
   const contentHtml = processed.toString();
   const fm = doc.frontmatter;

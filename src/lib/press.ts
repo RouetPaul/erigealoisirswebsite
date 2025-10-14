@@ -9,6 +9,8 @@ export type PressFrontmatter = {
   excerpt: string;
   hero?: string;
   attachment?: string;
+  externalUrl?: string;
+  source?: string;
   tags?: string[];
   lang?: string;
 };
