@@ -23,11 +23,11 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
       {/* Section piliers retirée */}
       <Kpis
         items={[
-          { label: 'clients / an', value: 950_000 },
+          { label: 'visiteurs / an', value: 1_700_000 },
           { label: 'chiffre d’affaires', value: 14_000_000, suffix: '€' },
           { label: 'centres ouverts', value: 12 },
           { label: 'centres en ouverture', value: 6 },
-          { label: 'collaborateurs impliqués', value: 300 },
+          { label: 'collaborateurs impliqués', value: 200 },
           { label: 'Experts intégrés de A à Z par projet', textValue: 'Experts intégrés' },
         ]}
         infraItems={[

@@ -15,7 +15,7 @@ export function LeaderQuote() {
         transition={{ duration: 0.25 }}
         className="mt-6"
       >
-        <Quote author="Louis Dary" source="Président, Erigea Loisirs">
+        <Quote author="Louis Dary" source="Directeur Général, Erigea Loisirs">
           “Nous construisons des lieux de vie immersifs et accessibles, pensés pour rassembler
           familles, amis et entreprises autour d’expériences positives et mémorables.”
         </Quote>

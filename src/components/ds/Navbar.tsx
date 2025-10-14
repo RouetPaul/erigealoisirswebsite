@@ -36,9 +36,9 @@ export function Navbar({ locale }: { locale: string }) {
           <Image
             src="https://cdn.webindiz.fr/6717c9d7-7cef-474b-9277-4e0998d47d9c.png"
             alt="Erigea Loisirs"
-            width={132}
-            height={28}
-            className="h-7 w-auto object-contain"
+            width={198}
+            height={42}
+            className="h-[42px] w-auto object-contain"
             priority
           />
         </Link>

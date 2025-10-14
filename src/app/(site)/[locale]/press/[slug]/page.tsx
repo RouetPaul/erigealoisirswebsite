@@ -94,12 +94,16 @@ export default async function PressDetail({
           }),
         }}
       />
-      {fm.attachment && (
+      {fm.attachment ? (
         <p className="mt-6">
           <a className="underline" href={fm.attachment}>
-            Télécharger la pièce jointe
+            Télécharger le communiqué (PDF)
           </a>
         </p>
+      ) : (
+        <div className="mt-6 rounded-lg border border-neutral-200 bg-white p-4 max-w-3xl">
+          <p className="text-sm text-neutral-700">{fm.excerpt}</p>
+        </div>
       )}
     </article>
   );
